@@ -1,0 +1,142 @@
+body {
+    background-color: #F8F3E9;
+    font-family: system-ui, sans-serif;
+    color: #243B30;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+#main-header {
+    background-color: #2d4b3c;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.description {
+    color: #243B30;
+    line-height: 1.6;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+h1 {
+    color: #F8F3E9;
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.section-title {
+    color: #B83A32;
+    font-size: 1.8rem;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.intro {
+    color: #243B30;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin: 1rem auto;
+    max-width: 600px;
+    text-align: center;
+}
+
+strong {
+    color: #243B30;
+    font-weight: bold;
+
+}
+
+em {
+    color: #B83A32;
+    font-style: italic;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.external-link {
+    color: #7f221b;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+a:hover {
+    color: #243B30;
+    text-decoration: underline;
+}
+
+.list {
+    max-width: 400px;
+    margin: 0 auto;
+    padding-left: 40px;
+    color: #243B30;
+}
+
+.list li {
+    padding: 8px;
+    margin-bottom: 8px;
+    background-color: #EAE4D8;
+    border-radius: 6px;
+}
+
+.popular-pizzas {
+    display: flex;
+    list-style-type: circle;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.gallery-item {
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.gallery-item p {
+    color: #243B30;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #EAE4D8;
+}
+
+th,
+td {
+    border: 1px solid #C8BFAF;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #2d4b3c;
+    color: #F8F3E9;
+}
+
+td {
+    color: #243B30;
+}
